@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UTASVault - Academic Platform</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>@view-transition { navigation: auto; }</style>
+  
+ <body>
+  <div class="app-wrapper">
+   <nav class="navbar">
+    <div class="logo">
+     <svg class="logo-icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#1e3c72" /> <path d="M2 17L12 22L22 17" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> <path d="M2 12L12 17L22 12" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+     </svg><span class="logo-text" id="site-title">UTASVault</span>
+    </div>
+    <ul class="nav-links">
+     <li><a href="#home">Home</a></li>
+     <li><a href="#categories">Categories</a></li>
+     <li><a href="#features">Features</a></li>
+     <li><a href="#footer-text">About</a></li>
+     <a href="#" class="help-btn" onclick="openHelp()">Help</a>
+     <li><a href="#" id="login-link" class="login-btn">Login</a></li>
+     <li class="user-menu" id="user-menu">
+      <div class="user-avatar" id="user-avatar">
+
+      </div><span class="user-name" id="user-name">Ahmed</span> <button class="logout-btn" id="logout-btn">Logout</button></li>
+    </ul>
+   </nav>
+   <main>
+    <section class="hero-section" id="home">
+     <h1 class="hero-title" id="hero-title">Your Complete Academic Platform</h1>
+     <p class="hero-subtitle" id="hero-subtitle">Access all your study materials, summaries, and past exams in one reliable and organized place</p>
+     <div class="cta-buttons"> <button class="learn-more-btn" onclick="openLearnMore()">
+  Learn More
+</button>
+
+<div id="learnMoreModal" class="learn-modal">
+  <div class="learn-modal-content">
+
+    <span class="close-btn" onclick="closeLearnMore()">&times;</span>
+
+    <h2>Share Knowledge Easily</h2>
+
+    <p>
+     Students can upload summaries, previous exams, notes, and useful academic materials to support collaborative learning and help others access organized resources easily.
+    </p>
+
+  </div>
+</div>
+     </div>
+    </section>
+    <section class="search-section">
+     <div class="search-container"><input type="text" class="search-input" placeholder="Search for courses, summaries, or exams..." aria-label="Search for courses or topics"> <button class="search-button">Search</button>
+     </div>
+     
+    </section>
+    <section class="stats-section">
+     <div class="stats-container">
+      <div class="stat-item">
+       <div class="stat-number">
+        500+
+       </div>
+       <div class="stat-label">
+        Study Summaries
+       </div>
+      </div>
+      <div class="stat-item">
+       <div class="stat-number">
+        300+
+       </div>
+       <div class="stat-label">
+        Previous Exams
+       </div>
+      </div>
+      <div class="stat-item">
+       <div class="stat-number">
+        1000+
+       </div>
+       <div class="stat-label">
+        Active Students
+       </div>
+      </div>
+      <div class="stat-item">
+       <div class="stat-number">
+        50+
+       </div>
+       <div class="stat-label">
+        Courses
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="categories-section" id="categories">
+     <h2 class="section-title">Browse by Category</h2>
+     <p class="section-subtitle">Explore our organized collection of academic resources</p>
+     <div class="categories-grid">
+      <div class="category-card" data-category="engineering">
+       <svg class="category-icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" stroke="#1e3c72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+       </svg>
+       <h3 class="category-title">Engineering</h3>
+       <div class="category-count">
+        120+ Resources
+       </div>
+       <p class="category-description">Mechanical, Electrical, Civil Engineering materials and more</p>
+      </div>
+      <div class="category-card" data-category="business">
+       <svg class="category-icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" stroke="#1e3c72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+       </svg>
+       <h3 class="category-title">Business</h3>
+       <div class="category-count">
+        95+ Resources
+       </div>
+       <p class="category-description">Business Administration, Management, and Economics</p>
+      </div>
+      <div class="category-card" data-category="it">
+       <svg class="category-icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="3" width="20" height="14" rx="2" stroke="#1e3c72" stroke-width="2" /> <path d="M8 21h8M12 17v4" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" />
+       </svg>
+       <h3 class="category-title">Information Technology</h3>
+       <div class="category-count">
+        150+ Resources
+       </div>
+       <p class="category-description">Programming, Networks, Databases, and Cybersecurity</p>
+      </div>
+      
+      <div class="category-card" data-category="general">
+       <svg class="category-icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 19.5C4 18.837 4.26339 18.2011 4.73223 17.7322C5.20107 17.2634 5.83696 17 6.5 17H20" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> <path d="M6.5 2H20V22H6.5C5.83696 22 5.20107 21.7366 4.73223 21.2678C4.26339 20.7989 4 20.163 4 19.5V4.5C4 3.83696 4.26339 3.20107 4.73223 2.73223C5.20107 2.26339 5.83696 2 6.5 2Z" stroke="#1e3c72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+       </svg>
+       <h3 class="category-title">General Education</h3>
+       <div class="category-count">
+        110+ Resources
+       </div>
+       <p class="category-description">Math, English, Arabic, and Foundation courses</p>
+      </div>
+     </div>
+    </section>
+    <section class="features-section" id="features">
+     <h2 class="section-title" id="features-title">Platform Features</h2>
+     <p class="section-subtitle">Everything you need for academic success</p>
+     <div class="features-grid">
+      <div class="feature-card" data-feature="summaries">
+       <svg class="feature-icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 19.5C4 18.837 4.26339 18.2011 4.73223 17.7322C5.20107 17.2634 5.83696 17 6.5 17H20" stroke="#1e3c72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> <path d="M6.5 2H20V22H6.5C5.83696 22 5.20107 21.7366 4.73223 21.2678C4.26339 20.7989 4 20.163 4 19.5V4.5C4 3.83696 4.26339 3.20107 4.73223 2.73223C5.20107 2.26339 5.83696 2 6.5 2Z" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+       </svg>
+       <h3 class="feature-title" id="feature-1-title">Comprehensive Summaries</h3>
+       <p class="feature-description" id="feature-1-desc">Detailed study summaries for all subjects prepared by top-performing students</p><a href="#" class="feature-action">Explore Summaries →</a>
+      </div>
+      <div class="feature-card" data-feature="exams">
+       <svg class="feature-icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 11L12 14L22 4" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> <path d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16" stroke="#1e3c72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+       </svg>
+       <h3 class="feature-title" id="feature-2-title">Previous Exams</h3>
+       <p class="feature-description" id="feature-2-desc">Extensive collection of previous exams with solutions and detailed explanations</p><a href="#" class="feature-action">Browse Exams →</a>
+      </div>
+      
+      <div class="feature-card" data-feature="sharing">
+       <svg class="feature-icon" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> <circle cx="9" cy="7" r="4" stroke="#1e3c72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> <path d="M23 21V19C22.9993 18.1137 22.7044 17.2528 22.1614 16.5523C21.6184 15.8519 20.8581 15.3516 20 15.13" stroke="#ff6b35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> <path d="M16 3.13C16.8604 3.35031 17.623 3.85071 18.1676 4.55232C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89318 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88" stroke="#1e3c72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+       </svg>
+       <h3 class="feature-title" id="feature-4-title">Collaborative Sharing</h3>
+       <p class="feature-description" id="feature-4-desc">Easily share your notes and resources with fellow students</p><a href="#" class="feature-action">Start Sharing →</a>
+       </div>
+     </div>
+    </section>
+   </main>
+   <footer class="footer">
+    <div class="footer-content">
+     <p class="footer-text" id="footer-text">UTASVault - A comprehensive academic platform for University of Technology and Applied Sciences students <br>
+       We strive to provide a reliable and organized source for educational resources</p>  
+       <div class="contact-box">
+
+  <h2>Contact Us</h2>
+<p
+  <a class="contact-item"
+   href="https://wa.me/96895955395"
+   target="_blank">
+   <i class="fa-brands fa-whatsapp"></i> +968 95955395
+</a>
+
+  <a class="contact-item"
+   href="https://wa.me/96872250296"
+   target="_blank">
+      &nbsp;  +968 72250296
+  </a></p>
+  <a class="contact-item"
+     href="mailto:utasvaultplatform@gmail.com">
+     ✉️ utasvaultplatform@gmail.com
+  </a>
+
+</div>
+    </div>
+   </footer>
+  </div>
+  <div class="modal" id="modal">
+   <div class="modal-content"><span class="modal-close" id="modal-close">×</span>
+    <h2 class="modal-title" id="modal-title">Feature Details</h2>
+    <p class="modal-description" id="modal-description">Loading...</p>
+    <ul class="modal-list" id="modal-list"></ul>
+   </div>
+  </div>
+  <div class="modal auth-modal" id="auth-modal">
+   <div class="modal-content"><span class="modal-close" id="auth-modal-close">×</span>
+    <h2 class="modal-title">Welcome to UTASVault</h2>
+    <div class="auth-tabs"><button class="auth-tab active" data-tab="login">Login</button> <button class="auth-tab" data-tab="signup">Sign Up</button>
+    </div>
+    <div class="success-message" id="success-message"></div>
+    <form class="auth-form active" id="login-form">
+     <div class="form-group"><label for="login-email">Email Address</label> <input type="email" id="login-email" required>
+      <div class="form-error" id="login-email-error">
+       Please enter a valid email
+      </div>
+     </div>
+
+
+     <!-- ------------------------------------------ لوجن كود --------------------------------- -->
+
+     <div class="form-group"><label for="login-password">Password</label> <input type="password" id="login-password" required>
+      <div class="form-error" id="login-password-error">
+       Password is required
+      </div>
+     </div><button type="submit" class="form-submit">Login</button>
+    </form>
+    <form class="auth-form" id="signup-form">
+     <div class="form-group"><label for="signup-name">Full Name</label> <input type="text" id="signup-name" required>
+      <div class="form-error" id="signup-name-error">
+       Name is required
+      </div>
+     </div>
+     <div class="form-group"><label for="signup-email">Email Address</label> <input type="email" id="signup-email" required>
+      <div class="form-error" id="signup-email-error">
+       Please enter a valid email
+      </div>
+     </div>
+     <div class="form-group"><label for="signup-password">Password</label> <input type="password" id="signup-password" required>
+      <div class="form-error" id="signup-password-error">
+       Password must be at least 6 characters
+      </div>
+     </div>
+     <div class="form-group"><label for="signup-confirm">Confirm Password</label> <input type="password" id="signup-confirm" required>
+      <div class="form-error" id="signup-confirm-error">
+       Passwords do not match
+      </div>
+     </div><button type="submit" class="form-submit">Create Account</button>
+    </form>
+   </div>
+  </div>
+  
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9aa456bc00934e98',t:'MTc2NTExMzgxOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+ 
+ 
+ <!-- --------------------------------- لتحميل الملفات --------------------------------------------------------- -->
+
+  <div class="modal" id="upload-modal">
+  <div class="modal-content">
+    <span class="modal-close" id="upload-close">&times;</span>
+    <h2 class="modal-title">Upload Study Material</h2>
+
+    <form id="upload-form" enctype="multipart/form-data">
+      
+      <div class="form-group">
+        <label>Title</label>
+        <input type="text" id="material-title" name="title" required>
+      </div>
+
+      <div class="form-group">
+        <label>Description</label>
+        <input type="text" id="material-desc" name="description">
+      </div>
+
+      <!--  ----------------------------- نوع التخصص-------------------------------------      -->
+
+      <div class="form-group">
+        <label>Category</label>
+         <select id="material-category" name="category" required>
+           <option value="">Select Category</option>
+           <option value="Engineering">Engineering</option>
+           <option value="Information Technology">Information Technology</option>
+           <option value="Business">Business</option>
+           <option value="General">General</option>
+         </select>
+      </div>
+
+    <!-- ---------------------------نوع الملف الدقيق-----------------------------------------   -->
+
+      <div class="form-group">
+  <label>Detailed Topic</label>
+  <select id="material-topic" name="topic" required>
+    <option value="">Select Topic</option>
+
+    <!-- --------------------------------مواضيع تقنية المعلومات--------------------------------------------------- -->
+
+    <option value="Programming">Programming</option>
+    <option value="Database Management">Database Management</option>
+    <option value="Networks">Networks</option>
+    <option value="Cybersecurity">Cybersecurity</option>
+    <option value="Operating Systems">Operating Systems</option>
+
+    
+   <!-- -----------------------------------مواضيع الهندسة ------------------------------------------ -->
+
+    <option value="Mechanical Engineering"> Mechanical Engineering (Thermodynamics, Mechanics, CAD)</option>
+    <option value="Electrical Engineering"> Electrical Engineering (Circuits, Electronics, Power Systems)</option>
+    <option value="Civil Engineering"> Civil Engineering (Structures, Materials, Surveying)</option>
+    <option value="Engineering Mathematics & Physics"> Engineering Mathematics and Physics</option>
+    <option value="Lab Reports & Projects"> Lab Reports and Project Examples</option>
+
+
+    <!-- ----------------------------------------مواضيع البزنس ------------------------------------ -->
+   
+    <option value="Financial Accounting"> Financial Accounting and Management Accounting</option>
+    <option value="Business Management"> Business Management and Strategic Planning</option>
+    <option value="Marketing"> Marketing Principles and Digital Marketing</option>
+    <option value="Economics"> Economics (Micro and Macroeconomics)</option>
+    <option value="Human Resource Management"> Human Resource Management</option>
+
+
+    <!-- --------------------General Education Topics--------------- -->
+    
+    <option value="Mathematics"> Mathematics (Calculus, Statistics, Algebra)</option>
+    <option value="English Language"> English (Academic Writing, Communication Skills)</option>
+    <option value="Arabic & Islamic Studies"> Arabic Language and Islamic Studies</option>
+    <option value="Critical Thinking"> Critical Thinking and Problem Solving</option>
+    <option value="Computer Literacy"> Computer Literacy and IT Skills</option>
+
+
+  </select>
+</div>
+
+
+      <div class="form-group">
+        <label>File</label>
+        <input type="file" id="material-file" name="file" required>
+      </div>
+
+      <button type="submit" class="form-submit">Upload</button>
+      <div id="upload-message"></div>
+
+    </form>
+  </div>
+</div>
+
+<div id="helpModal" class="modal">
+  <div class="modal-content">
+
+    <span class="close-btn" onclick="closeHelp()">&times;</span>
+
+    <h2>Help Center</h2>
+
+    <!-- ----------------------------------------- البحث/السيرش---------------------------------------------- -->
+    <input type="text" id="helpSearch" placeholder="Search..." onkeyup="searchHelp()">
+
+    <!-- -------------------------------------------- أسئةالهلب/FAQ -------------------------------------- -->
+    <div class="faq-item">
+      <button class="faq-question">How do I use the website?</button>
+      <div class="faq-answer">
+        You can create an account, log in, and start using the services.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Is my account information private?</button>
+      <div class="faq-answer">
+        Yes, your account information is kept private and secure. We do not share your personal data with third parties.
+      </div>
+    </div>
+
+   
+    <div class="faq-item">
+      <button class="faq-question">Is this service easy to use?</button>
+      <div class="faq-answer">
+Yes, the platform is designed to be simple, fast, and user-friendly for everyone.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How can users upload files and share notes with other students?</button>
+      <div class="faq-answer">
+        <p>The platform provides a Collaborative Sharing feature that allows students to easily share notes and learning resources with their peers.</p>
+
+<p>Through this feature, users can upload files, documents, and personal notes, and instantly share them with selected classmates or study groups. This makes collaboration simple, fast, and more efficient for group learning.</p>
+
+<p>By using the Collaborative Sharing button, you can:</p>
+
+<p>* Upload files and study materials with ease</p>
+<p>* Share notes instantly with fellow students</p>
+<p>* Access shared resources anytime, from anywhere</p>
+
+<p>In short, this feature is designed to enhance teamwork and make knowledge sharing between students smooth and seamless.</p>
+      </div>
+    </div>
+
+     <div class="faq-item">
+      <button class="faq-question">How can I contact support?</button>
+      <div class="faq-answer">
+        You can email us at: utasvaultplatform@gmail.com
+      </div>
+    </div>
+
+  </div>
+</div>
+<script>
+function openHelp() {
+  document.getElementById("helpModal").style.display = "block";
+}
+
+function closeHelp() {
+  document.getElementById("helpModal").style.display = "none";
+}
+
+// Close when clicking outside
+window.onclick = function(event) {
+  let modal = document.getElementById("helpModal");
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+}
+
+// FAQ toggle
+document.querySelectorAll(".faq-question").forEach(btn => {
+  btn.addEventListener("click", () => {
+    let answer = btn.nextElementSibling;
+    answer.style.display =
+      answer.style.display === "block" ? "none" : "block";
+  });
+});
+
+// Search
+function searchHelp() {
+  let input = document.getElementById("helpSearch").value.toLowerCase();
+  let items = document.querySelectorAll(".faq-item");
+
+  items.forEach(item => {
+    let text = item.innerText.toLowerCase();
+    item.style.display = text.includes(input) ? "block" : "none";
+  });
+}
+</script>
+ <script>
+function openLearnMore() {
+  document.getElementById("learnMoreModal").style.display = "block";
+}
+
+function closeLearnMore() {
+  document.getElementById("learnMoreModal").style.display = "none";
+}
+
+window.onclick = function(event) {
+  let modal = document.getElementById("learnMoreModal");
+
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+}
+</script>
+ </body>
+</html>  
